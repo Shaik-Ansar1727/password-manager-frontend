@@ -9,7 +9,7 @@ const Login = () => {
   const navigate = useNavigate();
 
   const loginMutation = useMutation({
-    mutationFn: (email, password) => login(email, password),
+    mutationFn: ({email, password}) => login(email, password),
     onSuccess: (data) => {
       console.log(data);
     },
